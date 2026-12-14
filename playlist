@@ -1,7 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Mediavision TV" tvg-logo="https://i.imgur.com/YPXs2Hh.png" group-title="Fifa Local TV",Mediavision TV
-http://193.239.186.231/ZDF/index.m3u8
-#EXTINF:-2 tvg-id="fifa TV" tvg-logo="https://i.imgur.com/YPXs2Hh.png" group-title="Fifa Local TV",fifa TV
-http://193.239.186.231/NPO1/index.m3u8
-#EXTINF:-3 tvg-id="fifa TV" tvg-logo="https://i.imgur.com/YPXs2Hh.png" group-title="Fifa 2 Local TV",fifa 2 TV
-https://hugh.cdn.rumble.cloud/live/y16rq9u0/slot-13/2rvn-cv3b_1080p/chunklist_DVR.m3u8
+#EXTINF:-1 tvg-id="AsianetNews.in" group-title="Malayalam",Asianet News
+https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8
+#EXTINF:-1 tvg-id="DWEnglish.de" group-title="News",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" group-title="News",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="ABCNews.us" group-title="News",ABC News Live
+https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn" group-title="News",CGTN English
+https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+#EXTINF:-1 tvg-id="Arirang.kr" group-title="News",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSportsXTRA.us" group-title="Sports",beIN Sports XTRA
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" group-title="Sports",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="InsightTV.nl" group-title="Entertainment",Insight TV
+https://insighttv-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NASATV.us" group-title="Science",NASA TV
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
